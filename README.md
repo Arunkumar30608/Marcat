@@ -81,7 +81,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 ### Step 2: Navigate to the Project
 
 ```bash
-cd OwnKart
+cd MarCat
 ```
 
 ### Step 3: Install Dependencies
