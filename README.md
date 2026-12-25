@@ -66,7 +66,7 @@ Customers also struggle to trust online products because they cannot physically 
 
 ## 5. Project Setup Instructions
 
-## Prerequisites
+## Pre requirement
 - Node.js and npm
 - Git
 - GitHub account
